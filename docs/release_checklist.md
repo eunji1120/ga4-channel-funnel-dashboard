@@ -24,5 +24,5 @@ Tick each item against the live report in an incognito window, not in edit mode.
 - [ ] No blank charts, "data set configuration error" or loading errors on any page
 - [ ] Layout checked on a laptop screen and a narrower window
 - [ ] Sharing settings: viewers only, editing restricted
-- [ ] BigQuery sandbox expiry: views were last created on 2026-10-23, so they expire around 2026-12-22. Re-run the `CREATE OR REPLACE VIEW` statements before 2026-12-15
+- [ ] BigQuery sandbox expiry: the table and views were last created on 2026-12-07 and expire 60 days later, on 2027-02-05 (01:50 UTC on 2027-02-06). Re-run `sql/daily_channel_funnel.sql`, `sql/daily_trend.sql` and `sql/qa_daily_flags.sql`, in that order, a week early: by 2027-01-29
 - [ ] README, `sql/`, Looker report and talking points describe the same version; change log updated
